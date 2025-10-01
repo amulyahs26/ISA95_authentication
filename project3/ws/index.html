@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WebSocket Client</title>
+</head>
+<body>
+    <h1>WebSocket Client</h1>
+    <div id="status">Connecting to server...</div>
+    <div id="messages"></div>
+    <div>
+        <input type="text" id="messageInput" placeholder="Type your message">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+
+    <script>
+        const status = document.getElementById('status');
+        const messages = document.getElementById('messages');
+        const messageInput = document.getElementById('messageInput');
+
+        // Connect to the WebSocket server
+        const ws = new WebSocket('ws://localhost:8000');
+
+        // Connection opened
+        ws.onopen = () => {
+            status.textContent = 'Connected to server';
+            status.style.color = 'green';
+        };
+
+        // Listen for messages
+        ws.onmessage = (event) => {
+            const message = document.createElement('div');
+            message.className = 'message';
+            message.textContent = event.data;
+            messages.appendChild(message);
+            messages.scrollTop = messages.scrollHeight;
+        };
+
+        // Connection closed
+        ws.onclose = () => {
+            status.textContent = 'Disconnected from server';
+            status.style.color = 'red';
+        };
+
+        // Handle errors
+        ws.onerror = (error) => {
+            console.error('WebSocket error:', error.message);
+            status.style.color = 'red';
+        };
+
+        // Send message to the server
+        function sendMessage() {
+            const message = messageInput.value.trim();
+            if (message) {
+                ws.send(message);
+                messageInput.value = '';
+            }
+        }
+        messageInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter'){
+                sendMessage();
+            }
+        });
+    </script>
+</body>
+</html>

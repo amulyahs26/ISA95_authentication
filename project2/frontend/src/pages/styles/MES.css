@@ -1,0 +1,153 @@
+/* Container */
+.mes-container {
+  padding: 20px 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+}
+
+/* Heading */
+.mes-container h2 {
+  color: #2c3e50;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.mes-container h3 {
+  color: #34495e;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+/* ERP details */
+.erp-details p {
+  margin: 5px 0;
+  font-size: 16px;
+  color: #2c3e50;
+}
+
+/* Table */
+.mes-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  background-color: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.mes-table th, .mes-table td {
+  padding: 12px 15px;
+  text-align: center;
+}
+
+.mes-table th {
+  background-color: #2980b9;
+  color: white;
+  font-weight: 600;
+}
+
+.mes-table td {
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 14px;
+}
+
+/* Row colors for status */
+.mes-table tr.active-row {
+  background-color: #eafaf1; /* light green */
+}
+
+.mes-table tr.inactive-row {
+  background-color: #ffe5e5; /* light red */
+}
+
+/* Inputs */
+.mes-table input[type="number"] {
+  width: 80px;
+  padding: 5px 8px;
+  border: 1px solid #bdc3c7;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.mes-table select {
+  padding: 5px 8px;
+  border: 1px solid #bdc3c7;
+  border-radius: 4px;
+  background-color: #fff;
+}
+
+/* Buttons */
+.mes-container button {
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.mes-container button:hover {
+  background-color: #2ecc71;
+}
+
+/* Error & success messages */
+.error-msg {
+  color: #e74c3c;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.success-msg {
+  color: #27ae60;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.mes-report-btn {
+  padding: 8px 16px;
+  background-color: #0078d7;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.comment-cell {
+  display: flex;
+  gap: 6px;
+}
+
+.comment-cell input {
+  flex: 1;
+  padding: 4px;
+}
+
+.send-btn {
+  padding: 4px 8px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .mes-container {
+    padding: 20px;
+  }
+
+  .mes-table th, .mes-table td {
+    padding: 10px 8px;
+  }
+
+  .mes-table input[type="number"] {
+    width: 60px;
+  }
+}

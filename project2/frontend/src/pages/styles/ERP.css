@@ -1,0 +1,127 @@
+/* ====== ERP Container ====== */
+.erp-container {
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f7f9fc;
+  color: #2c3e50;
+}
+
+.erp-header {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.erp-header h1 {
+  font-size: 32px;
+  color: #34495e;
+}
+
+.erp-section {
+  margin-bottom: 40px;
+}
+
+/* ====== Side by Side Layout ====== */
+.erp-dashboard-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px; /* space between form and table */
+}
+
+.erp-form-container {
+  flex: 0 0 420px; /* keep form fixed width */
+}
+
+.erp-orders-container {
+  flex: 1; /* table takes remaining space */
+  min-width: 0; /* prevents overflow */
+}
+
+/* ====== Form ====== */
+.erp-form {
+  display: grid;
+  gap: 10px;
+  max-width: 100%; /* ensure form fits its container */
+  padding: 15px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.erp-form input,
+.erp-form select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.erp-btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  background-color: #3498db;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.erp-btn:hover {
+  background-color: #2980b9;
+}
+
+/* ====== Table ====== */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.erp-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.erp-table th,
+.erp-table td {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+.erp-table th {
+  background-color: #3498db;
+  color: #fff;
+  font-weight: 600;
+}
+
+.status {
+  padding: 4px 8px;
+  border-radius: 4px;
+  color: white;
+  font-weight: bold;
+}
+
+.status.sent { background-color: #2ecc71; }
+.status.inprogress, .status.pending { background-color: #f39c12; }
+.status.failed { background-color: #e74c3c; }
+
+/* ====== Controls ====== */
+.controls {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.control-item label {
+  margin-right: 5px;
+  font-weight: 500;
+}
+
+.erp-footer {
+  text-align: center;
+  margin-top: 40px;
+  color: #7f8c8d;
+}
